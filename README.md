@@ -18,7 +18,7 @@ https://github.com/soubamlotika-creator/weather-intelligence-app-lottie
 The GitHub repository was connected to Cloudflare Pages with the
 following build configuration:
 - Framework preset: Vite
-- Build command: `npm run build`
+- Build command: `bun run build`
 - Output directory: `dist`
 
 Cloudflare automatically builds and deploys the app on every push to
