@@ -12,7 +12,7 @@ live using the built-in Preview panel.
 ### 2. Synced to GitHub
 Using AI Studio's built-in "Sync to GitHub" integration, the project
 was pushed to this repository:
-https://github.com/soubamlotika-creator/weather-app-lotika
+https://github.com/soubamlotika-creator/weather-intelligence-app-lottie
 
 ### 3. Deployed to Cloudflare Pages
 The GitHub repository was connected to Cloudflare Pages with the
@@ -25,7 +25,7 @@ Cloudflare automatically builds and deploys the app on every push to
 the `main` branch.
 
 ### Live URL
-https://weather-intelligence-lotika.pages.dev
+https://weather-intelligence-app-lotika.soubam-lotika.workers.dev/
 
 ### Tech Stack
 React, TypeScript, Vite, Tailwind CSS, Recharts — powered entirely by
